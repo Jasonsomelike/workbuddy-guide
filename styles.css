@@ -276,47 +276,6 @@ a { color: inherit; text-decoration: none; }
 .step-figure figcaption { display: flex; justify-content: space-between; gap: 9px; margin: 6px 2px 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
 .zoom-caption { white-space: nowrap; color: var(--green-text); font-weight: 680; }
 
-.student-panel { padding: 24px; border: 1px solid #d4ebe2; border-radius: 16px; background: linear-gradient(120deg, #f1fcf6 0, #fbfefc 72%); }
-.student-intro { display: grid; grid-template-columns: minmax(0, 1fr) 170px; align-items: start; gap: 22px; }
-.student-intro h3 { font-size: 24px; letter-spacing: -.024em; }
-.student-intro strong { color: var(--green-text); white-space: nowrap; }
-.student-status {
-  width: fit-content;
-  margin: 12px 0 10px;
-  padding: 4px 9px;
-  border: 1px solid #dddcc7;
-  border-radius: 5px;
-  background: #fffaf0;
-  color: #6c5022;
-  font-size: 13px;
-  font-weight: 650;
-  line-height: 1.5;
-}
-.qr-card { background: #fff; padding: 12px 8px; border: 1px solid #dcebe5; border-radius: 12px; text-align: center; }
-.qr-card img { width: 126px; margin: 0 auto 7px; }
-.qr-card figcaption { font-size: 13px; line-height: 1.55; }
-.qr-card figcaption span { display: block; color: var(--muted); font-size: 12px; }
-.student-steps { list-style: none; counter-reset: student-step; padding: 0; margin-top: 19px; }
-.student-steps li { position: relative; counter-increment: student-step; padding: 11px 0 11px 35px; border-top: 1px solid #dcece5; }
-.student-steps li::before {
-  content: counter(student-step);
-  position: absolute;
-  top: 12px;
-  left: 0;
-  width: 23px;
-  height: 23px;
-  border: 1px solid #c7e4d8;
-  border-radius: 50%;
-  color: var(--green-text);
-  text-align: center;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 21px;
-}
-.student-steps strong { color: var(--ink); }
-.student-steps p { margin-top: 2px; }
-.section-note { padding-top: 11px; border-top: 1px solid #dcece5; color: var(--muted); font-size: 13px; }
-
 .comparison { width: 100%; table-layout: fixed; border: 1px solid var(--line); border-radius: 12px; border-spacing: 0; overflow: hidden; }
 .comparison th, .comparison td { padding: 11px 15px; line-height: 1.55; text-align: left; }
 .comparison th { font-weight: 740; color: var(--ink); background: #f0f3f3; }
@@ -327,9 +286,8 @@ a { color: inherit; text-decoration: none; }
 
 .closing { margin-top: 40px; padding: 25px; border-radius: 16px; background: #e9f9f2; border: 1px solid #cdeadd; }
 .closing h2 { font-size: 25px; }
-.closing ol { margin: 10px 0 15px; padding-left: 1.4em; }
-.closing li::marker { color: var(--green-text); font-weight: 700; }
-.closing li + li { margin-top: 4px; }
+.closing p { margin: 10px 0 16px; }
+.closing p strong { color: var(--ink); white-space: nowrap; }
 .article-footer { margin-top: 22px; color: var(--muted); text-align: center; font-size: 12px; }
 .mobile-actions { display: none; }
 
@@ -451,19 +409,6 @@ a { color: inherit; text-decoration: none; }
   .step-figure { margin-top: 12px; }
   .shot-link { border-radius: 9px; }
   .step-figure figcaption { font-size: 11px; }
-  .student-panel { padding: 16px; }
-  .student-intro { grid-template-columns: minmax(0, 1fr); gap: 13px; }
-  .student-intro h3 { font-size: 21px; }
-  .qr-card {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 9px;
-    text-align: left;
-  }
-  .qr-card img { width: 126px; flex: 0 0 auto; margin: 0; }
-  .student-steps { margin-top: 15px; }
   .comparison th, .comparison td { padding: 10px 11px; font-size: 14px; }
   .closing { margin-top: 29px; padding: 18px; }
   .closing h2 { font-size: 22px; }
