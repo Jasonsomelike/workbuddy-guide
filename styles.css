@@ -58,9 +58,27 @@ a { color: inherit; text-decoration: none; }
 .site-brand { font-weight: 700; color: var(--ink); }
 .site-brand img { width: 77px; }
 .site-brand span { border-left: 1px solid var(--line); padding-left: 15px; }
-.site-nav-links { gap: 25px; }
+.site-nav-links { gap: 22px; }
 .site-nav-links a { padding-block: 8px; }
 .site-nav-links a:hover, .text-link:hover { color: var(--green-text); text-decoration: underline; text-underline-offset: 4px; }
+.site-nav-links a.nav-almanac {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid #b6dfd0;
+  background: #edfbf4;
+  color: var(--green-text);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .16s, border-color .16s;
+}
+.site-nav-links a.nav-almanac:hover {
+  background: #dcf7ea;
+  border-color: #7cc7ab;
+  text-decoration: none;
+}
 .reading-progress { position: absolute; inset: auto 0 -1px; height: 2px; pointer-events: none; }
 .reading-progress span { display: block; height: 100%; background: var(--green); transform: scaleX(0); transform-origin: left; }
 
@@ -178,6 +196,8 @@ a { color: inherit; text-decoration: none; }
 .button-primary:hover { background: #17473b; border-color: #17473b; }
 .button-outline { background: #fff; border-color: #c8ddd4; }
 .button-outline:hover { background: #e7f9f0; border-color: #82c6ac; }
+.button-almanac { background: #effbf6; border-color: #9ad8c0; color: var(--green-text); }
+.button-almanac:hover { background: #dcf7ea; border-color: #66be9d; }
 .offer-secondary .button, .text-link { min-height: 38px; font-size: 13px; }
 .text-link { display: inline-flex; align-items: center; gap: 4px; color: var(--green-text); font-weight: 700; }
 .offer-date { margin-top: 12px; color: var(--muted); font-size: 12px; line-height: 1.5; }
@@ -204,7 +224,81 @@ a { color: inherit; text-decoration: none; }
 .reward-rules dt { color: var(--ink); font-weight: 700; font-size: 13px; }
 .reward-rules dd { font-size: 13px; line-height: 1.55; }
 
-.article-section { margin-top: 52px; }
+.almanac-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 14px;
+  padding: 13px 16px;
+  border: 1px solid #bfe3d5;
+  border-radius: 14px;
+  background: linear-gradient(105deg, #f3fcf8 0%, #ffffff 68%, #eff9f5 100%);
+  box-shadow: 0 4px 14px rgba(13, 122, 98, .055);
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.almanac-banner:hover {
+  transform: translateY(-1px);
+  border-color: #6fc2a4;
+  box-shadow: 0 8px 20px rgba(13, 122, 98, .1);
+}
+.almanac-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.almanac-emblem {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  color: var(--ink);
+}
+.almanac-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.almanac-banner-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.almanac-tag {
+  padding: 1px 7px;
+  border-radius: 99px;
+  background: #e2f7ee;
+  border: 1px solid #b5e0cf;
+  color: var(--green-text);
+  font-size: 11px;
+  font-weight: 700;
+}
+.almanac-banner-desc {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.almanac-banner-cta {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--green-text);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.almanac-banner:hover .almanac-banner-cta { background: #005440; }
+
+.article-section { margin-top: 44px; }
 .section-title {
   border-top: 1px solid var(--line);
   padding-top: 19px;
@@ -399,7 +493,16 @@ a { color: inherit; text-decoration: none; }
   .offer-date { margin-top: 7px; }
   .reward-rules summary { padding: 10px 15px; }
   .reward-rules dl { padding-inline: 15px; gap: 10px; }
-  .article-section { margin-top: 37px; }
+  .almanac-banner {
+    padding: 12px 13px;
+    gap: 10px;
+    border-radius: 13px;
+  }
+  .almanac-emblem { width: 30px; height: 30px; }
+  .almanac-banner-title { font-size: 14px; }
+  .almanac-banner-desc { font-size: 11.5px; }
+  .almanac-banner-cta { padding: 6px 11px; font-size: 12px; }
+  .article-section { margin-top: 32px; }
   .section-title { margin-bottom: 18px; padding-top: 16px; font-size: 24px; }
   .step { padding-left: 0; }
   .step-copy h3 { padding: 3px 0 0 40px; font-size: 18px; line-height: 1.47; }
